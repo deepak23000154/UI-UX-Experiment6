@@ -1,6 +1,5 @@
 # UI-UX-Experiment6
-# NAME: VIDHYA SHREE K
-# REG NO: 212225230296
+
 ## Aim:
 To complete the Combined Scenarois.
 
